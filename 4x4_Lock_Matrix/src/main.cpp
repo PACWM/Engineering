@@ -186,7 +186,7 @@ bool edit(){ //setup loop
 		digitalWrite(BUZZER_PIN,HIGH); //buzzer logic
 
 		char letter = keys[y][x];
-		if (letter == '#' and pointer >= 0) { //canc
+		if (letter == '#' and pointer > 0) { //canc
 			new_keypass[pointer] = 0;
 			pointer --;
 
